@@ -1,18 +1,18 @@
 
-# Bato-Caramoran NMT Translator
+Bato-Caramoran NMT Translator
 
-## Project Description
+Project Description
 This project focuses on developing a Neural Machine Translation (NMT) system for English, Bato, and Caramoran languages.
 
 The system aims to help preserve and promote local languages through machine learning and natural language processing.
 
-## Objectives
+Objectives
 - Develop a translation system for English, Bato, and Caramoran.
 - Apply NLLB-200 for neural machine translation.
 - Fine-tune the model using LoRA.
 - Evaluate the translation performance.
 
-## Technologies Used
+Technologies Used
 - Python
 - Google Colab
 - NLLB-200
@@ -21,7 +21,7 @@ The system aims to help preserve and promote local languages through machine lea
 - PyTorch
 - FastAPI
 
-## Project Structure
+Project Structure
 - data/
 - notebooks/
 - scripts/
@@ -31,5 +31,5 @@ The system aims to help preserve and promote local languages through machine lea
 - train.py
 - requirements.txt
 
-## Researchers
+Researchers
 Bato-Caramoran NMT Translator Team
